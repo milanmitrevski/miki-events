@@ -44,7 +44,7 @@ export default function RootLayout({ children }: LayoutProps<'/'>) {
           enableSystem
           disableTransitionOnChange
         >
-          <div className="absolute inset-0 z-[-1]">
+          <div className="absolute inset-0 z-[-1] w-full h-screen">
             <GhostFibers
               glowColor="#8b5cf6"
               layers={3}
