@@ -2,6 +2,7 @@ import Link from 'next/link';
 import { Metadata } from 'next';
 import { redirect } from 'next/navigation';
 import { headers } from 'next/headers';
+import { connection } from 'next/server';
 import {
   Card,
   CardContent,
@@ -20,6 +21,8 @@ export const metadata: Metadata = {
 export const instant = false;
 
 export default async function SignInPage() {
+  await connection();
+
   const session = await auth.api.getSession({
     headers: await headers(),
   });
