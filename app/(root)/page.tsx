@@ -1,11 +1,8 @@
-import { connection } from 'next/server';
 import EventList from '@/components/shared/event/event-list';
 import { getAllEvents } from '@/lib/actions/event.actions';
 import { Suspense } from 'react';
 
 async function EventsContent() {
-  await connection();
-
   const { data, dataCount } = await getAllEvents();
 
   return (
