@@ -24,23 +24,22 @@ export default async function EventDetail({ params }) {
   }
 
   return (
-    <section className="flex flex-col items-start mt-8">
-      <div className="flex flex-col w-2/3">
-        <h1 className="text-5xl font-bold pb-3">{currentEvent?.title}</h1>
+    <section className="flex flex-col items-start mt-3">
+      <div className="flex flex-col lg:w-2/3">
+        <h1 className="text-3xl lg:text-5xl font-bold pb-3">
+          {currentEvent?.title}
+        </h1>
         <p className="font-semibold">{currentEvent?.description}</p>
       </div>
 
-      <div className="flex flex-row gap-8 w-3/3 items-start mt-8">
+      <div className="flex flex-col lg:flex-row gap-8 w-3/3 items-start mt-8">
         <div className="flex flex-col flex-2 gap-8">
           <Image
             src={currentEvent?.image}
             alt="Event Banner"
-            width={350}
-            height={350}
-            className="rounded"
-            style={{
-              width: '70%',
-            }}
+            width={400}
+            height={400}
+            className="rounded self-center lg:self-start w-full h-auto"
           />
 
           <section className="flex-col pt-4 max-w-3xl">
@@ -83,7 +82,7 @@ export default async function EventDetail({ params }) {
           </section>
         </div>
 
-        <aside className="flex-1 w-full p-4 border-l border-gray-700 gap-6 px-5">
+        <aside className="flex-1 w-full p-4 lg:border-l border-gray-700 gap-6 px-5">
           <Card className="bg-transparent p-4">
             <h2 className="font-semibold text-2xl">Book Your Spot</h2>
             <p>Be the first to book!</p>

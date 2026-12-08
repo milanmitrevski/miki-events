@@ -31,7 +31,7 @@ export default function CreateEventForm() {
 
   return (
     <form className="flex flex-col gap-4" action={action}>
-      <div className="grid grid-cols-3 gap-4">
+      <div className="grid grid-cols-1 lg:grid-cols-3 gap-4">
         <div>
           <Label htmlFor="title" className="pb-1">
             Title

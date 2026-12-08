@@ -10,13 +10,13 @@ import { Calendar } from 'lucide-react';
 export default function Header() {
   return (
     <header className="w-full border-b">
-      <div className="wrapper flex-between">
-        <div className="flex-start">
+      <div className="wrapper lg:flex lg:justify-between lg:items-center ">
+        <div className="text-center lg:flex-start">
           <Link href="/">
             <span className="font-bold text-2xl">{APP_NAME}</span>
           </Link>
         </div>
-        <div className="flex gap-3">
+        <div className="flex justify-around gap-3 pt-3">
           <ModeToggle />
           <Button variant="outline">
             <Link
