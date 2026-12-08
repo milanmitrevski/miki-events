@@ -28,11 +28,3 @@ export async function uploadToCloudinary(
     throw new Error('Failed to upload image.');
   }
 }
-
-export async function deleteFromCloudinary(publicId: string) {
-  try {
-    await cloudinary.uploader.destroy(publicId);
-  } catch (error) {
-    console.error('Cloudinary delete error:', error);
-  }
-}
